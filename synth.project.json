@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "showground-heritage-grandstand",
+  "domain": "made_world",
+  "work_packet": "TW-13",
+  "entity_iri": "https://qualia.poiesis.org/entities/showground-heritage-grandstand",
+  "entry_source": "source/showground-heritage-grandstand.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
